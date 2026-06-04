@@ -1,0 +1,6 @@
+{
+  "name": "Atelier – Architecture & Interior Design",
+  "description": "A premium, modern, luxury architecture and interior design experience client application with AI-powered consulting, detailed design pricing estimates, and sophisticated portfolio galleries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

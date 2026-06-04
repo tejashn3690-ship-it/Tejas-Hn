@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,300;0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-display: "Space Grotesk", sans-serif;
+
+  --color-gold: #C5A059;
+  --color-charcoal: #1A1A1A;
+  --color-cream: #F9F7F2;
+}
+
+/* Redefine old scrollbar colors for standard luxury feel */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #C5A059;
+  border-radius: 99px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F9F7F2;
+  color: #1A1A1A;
+}
+
+/* Editorial Style utilities matching mockup exactly */
+.serif {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.gold-accent {
+  color: #C5A059;
+}
+
+.bg-charcoal {
+  background-color: #1A1A1A;
+}
+
+.border-gold {
+  border-color: #C5A059;
+}
+
+.tracking-luxury {
+  letter-spacing: 0.25em;
+}
+
+.marble-overlay {
+  background: linear-gradient(135deg, rgba(255,255,255,0.4) 0%, rgba(243,235,215,0.2) 100%);
+}
